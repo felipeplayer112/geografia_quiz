@@ -1,0 +1,11 @@
+body{
+    align-items: center;
+    text-align: center;
+}
+
+#continue{
+    color: black;
+    width: 400px;
+    height: 100px;
+    background-color: yellow;
+}
